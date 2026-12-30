@@ -473,8 +473,26 @@ footer {
 
     border: 1px solid rgba(255,255,255,0.5);
 
+    position: relative;
+
+    padding-bottom: 64px;
+
     box-shadow:
         0 8px 25px rgba(122,87,183,0.12);
+}
+
+.menu-card::after {
+    content: "👆 タップで詳細";
+    position: absolute;
+    right: 16px;
+    bottom: 14px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(122, 87, 183, 0.1);
+    color: #6b4eb0;
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1.4;
 }
 
 /* セクション見出し */
@@ -502,6 +520,11 @@ h2 {
 
     box-shadow:
         0 10px 30px rgba(122,87,183,0.25);
+}
+
+.menu-link:focus-visible .menu-card {
+    outline: 3px solid #6b4eb0;
+    outline-offset: 3px;
 }
 /* ---------------- */
 /* 詳細ページ */
