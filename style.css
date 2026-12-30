@@ -1,0 +1,934 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Yu Gothic", sans-serif;
+    line-height: 1.8;
+    color: #333;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #f8f2ff 50%,
+            #eef7ff 100%
+        );
+
+    background-attachment: fixed;
+}
+
+/* ---------------- */
+/* トップ画像 */
+/* ---------------- */
+
+.hero {
+    position: relative;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hero-overlay {
+
+    position: absolute;
+
+    top: 38%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background: rgba(255,255,255,0.75);
+
+    padding: 40px;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.12);
+
+    backdrop-filter: blur(10px);
+
+    text-align: center;
+
+    width: 80%;
+    max-width: 700px;
+}
+
+.hero-overlay h1 {
+
+    font-size: 3rem;
+    color: #5b3d8c;
+    margin-bottom: 15px;
+}
+
+.sub-title {
+
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.hero-overlay h1 {
+    font-size: 3rem;
+    color: #5b3d8c;
+}
+
+.sub-title {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.sub-title-message {
+    display: inline-block;
+    color: #72548c;
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.sub-title-service {
+    display: inline-block;
+    color: #555;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+/* ---------------- */
+/* 共通 */
+/* ---------------- */
+
+section {
+    padding: 70px 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #5b3d8c;
+}
+
+/* ---------------- */
+/* プロフィール */
+/* ---------------- */
+
+.about {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.about p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    line-height: 2;
+}
+
+.concern-list {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 0;
+    text-align: left;
+    list-style-position: outside;
+}
+
+.concern-list li {
+    padding-left: 0;
+    margin: 0;
+    line-height: 2;
+}
+
+/* ---------------- */
+/* サービス */
+/* ---------------- */
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+
+    background: white;
+
+    width: 280px;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 2px 10px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #7a57b7;
+    margin-bottom: 10px;
+}
+
+/* ---------------- */
+/* メッセージ */
+/* ---------------- */
+
+.message {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.message p {
+    margin-bottom: 15px;
+    line-height: 2;
+}
+
+/* ---------------- */
+/* お問い合わせ */
+/* ---------------- */
+
+.contact form {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+input,
+textarea {
+
+    padding: 15px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 10px;
+}
+
+textarea {
+    height: 150px;
+}
+
+button {
+
+    background: #7a57b7;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #62459a;
+}
+
+.line-btn {
+    background: #06c755;
+    font-weight: 700;
+}
+
+.line-btn:hover {
+    background: #05a94a;
+}
+
+/* ---------------- */
+/* フェードイン */
+/* ---------------- */
+
+.fade-in {
+
+    opacity: 0;
+
+    transform: translateY(50px);
+
+    transition:
+        opacity 1.5s ease,
+        transform 1.5s ease;
+}
+
+.fade-in.show {
+
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+/* ---------------- */
+/* フッター */
+/* ---------------- */
+
+footer {
+
+    background: #5b3d8c;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+/* ---------------- */
+/* スマホ対応 */
+/* ---------------- */
+
+@media (max-width: 768px) {
+
+    .hero-overlay {
+
+        width: 90%;
+
+        padding: 25px;
+    }
+
+    .hero-overlay h1 {
+        font-size: 2rem;
+    }
+
+    .sub-title {
+        font-size: 1rem;
+    }
+
+    .sub-title-message {
+        font-size: 1.1rem;
+    }
+
+    .sub-title-service {
+        font-size: 0.95rem;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+.menu-grid {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    justify-content: center;
+
+    margin-top: 40px;
+}
+
+.menu-card {
+
+    background: white;
+
+    width: 320px;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+
+    transform: translateY(-5px);
+}
+
+.menu-card h3 {
+
+    color: #6b4eb0;
+
+    margin-bottom: 15px;
+}
+
+.time {
+
+    color: #777;
+
+    margin-bottom: 10px;
+}
+
+.time strong {
+
+    display: block;
+
+    color: #c04f6d;
+
+    font-size: 1.15rem;
+
+    line-height: 1.6;
+}
+
+.price {
+
+    font-size: 2rem;
+
+    font-weight: bold;
+
+    color: #7a57b7;
+
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+
+    .menu-card {
+
+        width: 100%;
+    }
+}
+/* ---------------- */
+/* ヒーリング風カード背景 */
+/* ---------------- */
+
+.about,
+.message,
+.service,
+.contact {
+
+    background: rgba(255, 255, 255, 0.72);
+
+    backdrop-filter: blur(8px);
+
+    -webkit-backdrop-filter: blur(8px);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.05);
+
+    margin-bottom: 50px;
+}
+
+/* メニューカードも少し高級感UP */
+
+.menu-card {
+
+    background: rgba(255,255,255,0.85);
+
+    backdrop-filter: blur(6px);
+
+    border: 1px solid rgba(255,255,255,0.5);
+
+    box-shadow:
+        0 8px 25px rgba(122,87,183,0.12);
+}
+
+/* セクション見出し */
+
+h2 {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    color: #6b4eb0;
+
+    letter-spacing: 0.1em;
+}
+.menu-link {
+
+    text-decoration: none;
+
+    color: inherit;
+}
+
+.menu-link:hover .menu-card {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 10px 30px rgba(122,87,183,0.25);
+}
+/* ---------------- */
+/* 詳細ページ */
+/* ---------------- */
+
+.detail-page {
+
+    max-width: 900px;
+
+    margin: 60px auto;
+
+    padding: 60px 40px;
+
+    text-align: center;
+}
+
+.detail-page p {
+
+    margin-bottom: 20px;
+
+    line-height: 2;
+}
+
+.detail-page .price {
+
+    font-size: 2.2rem;
+
+    margin-bottom: 15px;
+}
+
+/* ---------------- */
+/* ボタン */
+/* ---------------- */
+
+.btn {
+
+    display: inline-block;
+
+    background: #7a57b7;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 14px 30px;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+
+    background: #62459a;
+
+    transform: translateY(-3px);
+}
+
+/* ---------------- */
+/* セレクトボックス */
+/* ---------------- */
+
+select {
+
+    padding: 15px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 10px;
+
+    font-size: 1rem;
+
+    background: white;
+}
+
+/* ---------------- */
+/* 予約フォーム */
+/* ---------------- */
+
+.contact {
+
+    max-width: 900px;
+
+    margin: 50px auto;
+
+    text-align: center;
+}
+
+/* ---------------- */
+/* 戻るボタン間隔 */
+/* ---------------- */
+
+.back-link {
+
+    margin-top: 20px;
+}
+
+/* ---------------- */
+/* 詳細ページタイトル */
+/* ---------------- */
+
+.detail-page h2 {
+
+    margin-bottom: 20px;
+}
+
+/* ---------------- */
+/* おすすめポイント */
+/* ---------------- */
+
+.point-box {
+
+    background: rgba(255,255,255,0.75);
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,0.05);
+}
+select {
+
+    width: 100%;
+}
+.menu-link {
+
+    text-decoration: none;
+
+    color: inherit;
+
+    display: block;
+}
+/* ---------------- */
+/* お客様の声 */
+/* ---------------- */
+
+.customer-voices {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 70px 0;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.72);
+}
+
+.customer-voices h2 {
+    color: #72548c;
+}
+
+.voices-intro {
+    margin: 15px 30px 35px;
+    color: #666;
+}
+
+.voice-grid {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    padding: 10px 15% 28px;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 15%;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: #a98cc2 transparent;
+}
+
+.voice-grid::-webkit-scrollbar {
+    height: 6px;
+}
+
+.voice-grid::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.voice-grid::-webkit-scrollbar-thumb {
+    background: #b89bcf;
+    border-radius: 10px;
+}
+
+.voice-card {
+    flex: 0 0 70%;
+    max-width: 520px;
+    height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(120, 90, 150, 0.10);
+    scroll-snap-align: center;
+    transition: box-shadow 0.3s ease;
+}
+
+.voice-card:hover {
+    box-shadow: 0 12px 30px rgba(120, 90, 150, 0.18);
+}
+
+.voice-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .customer-voices {
+        margin: 30px 10px;
+        padding: 50px 0;
+    }
+
+    .voices-intro {
+        margin-inline: 20px;
+    }
+
+    .voice-grid {
+        gap: 14px;
+        padding-inline: 8%;
+        scroll-padding-inline: 8%;
+    }
+
+    .voice-card {
+        flex-basis: 84%;
+        height: 500px;
+    }
+}
+
+/* ---------------- */
+/* Instagram */
+/* ---------------- */
+
+.instagram {
+
+    max-width: 900px;
+
+    margin: 0 auto 50px;
+
+    padding: 60px 30px;
+
+    text-align: center;
+
+    background: rgba(255,255,255,0.72);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 8px 30px rgba(0,0,0,0.05);
+}
+
+.insta-id {
+
+    margin: 25px 0;
+
+    font-size: 1.4rem;
+
+    font-weight: bold;
+
+    color: #8a4fff;
+}
+
+.insta-btn {
+
+    display: inline-block;
+
+    padding: 15px 35px;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    color: white;
+
+    font-weight: bold;
+
+    background:
+        linear-gradient(
+            45deg,
+            #833ab4,
+            #fd1d1d,
+            #fcb045
+        );
+
+    transition: 0.3s;
+}
+
+.insta-btn:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px rgba(131,58,180,0.3);
+}
+/* ==========================
+   チャクラ調整セクション
+========================== */
+
+.chakra-section {
+    padding: 80px 20px;
+    background: linear-gradient(
+        180deg,
+        #fffaf5 0%,
+        #f5f0fa 50%,
+        #fffaf5 100%
+    );
+    text-align: center;
+}
+
+.chakra-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* 見出し */
+
+.chakra-section h2 {
+    font-size: 2rem;
+    color: #72548c;
+    margin-bottom: 35px;
+}
+
+.chakra-section h3 {
+    font-size: 1.5rem;
+    color: #80649a;
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+
+/* 説明文章 */
+
+.chakra-section p {
+    font-size: 1.05rem;
+    line-height: 2.1;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.chakra-intro {
+    font-weight: 500;
+}
+
+.chakra-accent {
+    color: #8a4fff;
+    font-weight: 700;
+}
+
+/* 効果カード */
+
+.chakra-benefits {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.chakra-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px 25px;
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 25px rgba(120, 90, 150, 0.08);
+
+    transition: transform 0.3s ease;
+}
+
+.chakra-card:hover {
+    transform: translateY(-5px);
+}
+
+.chakra-card h4 {
+    font-size: 1.2rem;
+    color: #795c95;
+    margin-bottom: 15px;
+}
+
+.chakra-card p {
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+/* おすすめ */
+
+.chakra-recommend {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 30px;
+
+    background: #ffffff;
+    border-radius: 20px;
+
+    box-shadow:
+        0 5px 20px rgba(120, 90, 150, 0.06);
+}
+
+.chakra-recommend ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.chakra-recommend li {
+    padding: 12px 0;
+    font-size: 1.05rem;
+    color: #555;
+    border-bottom: 1px solid #eee;
+}
+
+.chakra-recommend li:last-child {
+    border-bottom: none;
+}
+
+/* 最後のメッセージ */
+
+.chakra-section .chakra-message {
+    margin-top: 55px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #80649a;
+    line-height: 2;
+}
+
+/* 注意書き */
+
+.chakra-section .chakra-note {
+    margin-top: 35px;
+    font-size: 0.8rem;
+    color: #888;
+    line-height: 1.8;
+}
+
+/* スマホ対応 */
+
+@media screen and (max-width: 768px) {
+
+    .chakra-section {
+        padding: 55px 18px;
+    }
+
+    .chakra-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .chakra-section h3 {
+        font-size: 1.25rem;
+    }
+
+    .chakra-benefits {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .chakra-card {
+        padding: 25px 20px;
+    }
+
+    .chakra-section p {
+        font-size: 0.95rem;
+    }
+
+    .chakra-section .chakra-message {
+        font-size: 1.1rem;
+    }
+
+}

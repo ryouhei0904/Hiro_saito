@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ヒーリング | ヒーリング★ヒロ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="about fade-in">
+
+    <h2>ヒーリング</h2>
+
+    <p class="price">
+        60分 ¥5,000
+    </p>
+
+    <p>
+        対面・オンライン対応
+    </p>
+
+    <br>
+
+    <p>
+        心の鑑定に加え、チャクラ調整で日常のストレスや疲れ、
+        <br>
+        理由の分からない不安感などを癒しながらのカウンセリングです。
+        <br>
+        対面かビデオ通話どちらかお選び頂けます。
+    </p>
+
+    <ul class="concern-list">
+        <li>疲れが取れない</li>
+        <li>エネルギー不足を感じる</li>
+        <li>気持ちをリセットしたい</li>
+        <li>癒されたい</li>
+    </ul>
+
+    <a
+        href="https://lin.ee/Rq28cf3"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn line-btn">
+        公式LINEで予約する
+    </a>
+
+    <br><br>
+
+    <a href="index.html" class="btn">
+        トップページへ戻る
+    </a>
+
+</section>
+
+<script>
+const items = document.querySelectorAll('.fade-in');
+
+function checkFade() {
+    items.forEach(item => {
+        const position = item.getBoundingClientRect().top;
+
+        if(position < window.innerHeight - 100) {
+            item.classList.add('show');
+        }
+    });
+}
+
+window.addEventListener('scroll', checkFade);
+checkFade();
+</script>
+
+</body>
+</html>

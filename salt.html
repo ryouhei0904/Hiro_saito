@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ヒマラヤ岩塩 | ヒーリング★ヒロ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="about fade-in">
+
+    <h2>ヒマラヤ岩塩</h2>
+
+    <p class="price">
+        ¥1,000
+    </p>
+
+    <p>
+        ブラック・ピンク
+    </p>
+
+    <br>
+
+    <p>
+        ヒーリングエネルギーを封入した
+        ヒマラヤ岩塩です。
+    </p>
+
+    <p>
+        開運やリラックスするためのお供として、
+        日常生活に取り入れていただけます。
+    </p>
+
+    <p>
+        お部屋の浄化や魔除けをしたい方にもおすすめです。
+    </p>
+
+    <a
+        href="https://lin.ee/Rq28cf3"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn line-btn">
+        公式LINEで申し込む
+    </a>
+
+    <br><br>
+
+    <a href="index.html" class="btn">
+        トップページへ戻る
+    </a>
+
+</section>
+
+<script>
+const items = document.querySelectorAll('.fade-in');
+function checkFade() {
+    items.forEach(item => {
+        const position = item.getBoundingClientRect().top;
+        if(position < window.innerHeight - 100) {
+            item.classList.add('show');
+        }
+    });
+}
+window.addEventListener('scroll', checkFade);
+checkFade();
+</script>
+
+</body>
+</html>

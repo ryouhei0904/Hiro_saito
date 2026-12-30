@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>心の鑑定 | ヒーリング★ヒロ</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="about fade-in">
+
+        <h2>心の鑑定</h2>
+
+        <p class="price">
+            30分　¥3,000
+        </p>
+
+        <p>
+            対面かビデオ通話かどちらかお選び頂けます。
+        </p>
+
+        <br>
+
+        <p>
+            ご自身でも気づきにくい潜在意識にある
+            心の想いを感じ取りながら、<br>
+            今のあなたに必要なメッセージや
+            気づきをお伝えします。
+        </p>
+
+        <ul class="concern-list">
+            <li>人間関係の悩み</li>
+            <li>仕事の悩み</li>
+            <li>恋愛の悩み</li>
+            <li>将来への不安</li>
+            <li>人生の方向性</li>
+        </ul>
+
+        <br>
+
+        <a
+            href="https://lin.ee/Rq28cf3"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn line-btn">
+            公式LINEで予約する
+        </a>
+
+        <br><br>
+
+        <a href="index.html" class="btn">
+            トップページへ戻る
+        </a>
+
+    </section>
+
+    <script>
+
+        const items = document.querySelectorAll('.fade-in');
+
+        function checkFade() {
+
+            items.forEach(item => {
+
+                const position =
+                item.getBoundingClientRect().top;
+
+                if (position < window.innerHeight - 100) {
+
+                    item.classList.add('show');
+
+                }
+
+            });
+
+        }
+
+        window.addEventListener(
+            'scroll',
+            checkFade
+        );
+
+        checkFade();
+
+    </script>
+
+</body>
+
+</html>

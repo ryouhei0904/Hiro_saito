@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>遠隔ヒーリング | ヒーリング★ヒロ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="about fade-in">
+
+    <h2>遠隔ヒーリング</h2>
+
+    <p class="price">
+       10分 ¥4,000
+    </p>
+
+    <br>
+
+    <p>
+        ご自宅にいながら受けられるヒーリングです。
+    </p>
+
+    <p>
+        終了後に現在の状態や必要なメッセージを
+        メールでお伝えします。
+    </p>
+
+    <p>
+        遠方にお住まいの方や、
+        対面が難しい方にもおすすめです。
+    </p>
+
+    <a
+        href="https://lin.ee/Rq28cf3"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn line-btn">
+        公式LINEで予約する
+    </a>
+
+    <br><br>
+
+    <a href="index.html" class="btn">
+        トップページへ戻る
+    </a>
+
+</section>
+
+<script>
+const items = document.querySelectorAll('.fade-in');
+function checkFade() {
+    items.forEach(item => {
+        const position = item.getBoundingClientRect().top;
+        if(position < window.innerHeight - 100) {
+            item.classList.add('show');
+        }
+    });
+}
+window.addEventListener('scroll', checkFade);
+checkFade();
+</script>
+
+</body>
+</html>

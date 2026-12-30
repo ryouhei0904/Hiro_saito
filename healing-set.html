@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ヒーリング5回セット | ヒーリング★ヒロ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="about fade-in">
+
+    <h2>ヒーリング5回セット</h2>
+
+    <p class="price">
+        ¥30,000
+    </p>
+
+    <p>
+        1回 120分
+    </p>
+
+    <p>
+        インナーチャイルド癒し含む
+    </p>
+
+    <br>
+
+    <p>
+        一度だけではなく、
+        継続することでさらに変化を感じたい方向けの
+        特別コースです。
+    </p>
+
+    <p>
+        ヒーリングに加え、
+        インナーチャイルドの癒しも行い、<br>
+        心の奥深くにある思い込みや
+        ブロックの解放を目指します。
+    </p>
+
+    <p>
+        自分自身とじっくり向き合いたい方に
+        おすすめです。
+    </p>
+
+    <a
+        href="https://lin.ee/Rq28cf3"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn line-btn">
+        公式LINEで予約する
+    </a>
+
+    <br><br>
+
+    <a href="index.html" class="btn">
+        トップページへ戻る
+    </a>
+
+</section>
+
+<script>
+const items = document.querySelectorAll('.fade-in');
+function checkFade() {
+    items.forEach(item => {
+        const position = item.getBoundingClientRect().top;
+        if(position < window.innerHeight - 100) {
+            item.classList.add('show');
+        }
+    });
+}
+window.addEventListener('scroll', checkFade);
+checkFade();
+</script>
+
+</body>
+</html>
